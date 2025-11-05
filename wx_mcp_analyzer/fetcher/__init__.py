@@ -1,0 +1,1 @@
+"""Fetcher package for WeChat article retrieval"""
